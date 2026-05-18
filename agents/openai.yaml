@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki"
+  short_description: "处理 LLM wiki / Markdown knowledge vault 的入库、查询、初始化与维护工作。"
+  default_prompt: "使用本 skill 执行 LLM wiki 入库、查询、初始化或 lint 维护任务。"
